@@ -1,5 +1,4 @@
-login to DSM via SSH
+Login to DSM via SSH and issue follwing command.
 ```
 sudo synoservicecfg --restart nginx
 ```
-nginx.conf is overwritten and revered to the default setting by DSM after reload

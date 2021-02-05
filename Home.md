@@ -5,6 +5,11 @@ Welcome to the syno_moments_slider wiki!
 
 ---
 
+# Node.js
+- [[how to encode an image to base64 format and put into a HTML file]]
+
+---
+
 # Axios
 - [[how to get an image]]
 

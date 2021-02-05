@@ -18,6 +18,7 @@ Welcome to the syno_moments_slider wiki!
 # Express.js
 - [[how to get the last element in the resource path(parameter)]]
 - [[how to get the query string]]
+- [[how to send HTML file back to client]]
 - [[how to make static files in a folder public]]
 
 ---

@@ -1,5 +1,10 @@
 Welcome to the syno_moments_slider wiki!
 
+# JavaScript
+- [[how to write HTML texts into a HTML file]]
+
+---
+
 # Axios
 - [[how to get an image]]
 

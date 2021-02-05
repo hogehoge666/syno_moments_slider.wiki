@@ -1,5 +1,10 @@
 Welcome to the syno_moments_slider wiki!
 
+# Axios
+- [[how to get an image]]
+
+---
+
 # Express.js
 - [[how to make static files in a folder public]]
 

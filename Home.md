@@ -12,6 +12,7 @@ Welcome to the syno_moments_slider wiki!
 
 # Axios
 - [[how to get an image]]
+- [[major differences with the Fetch API]]
 
 ---
 

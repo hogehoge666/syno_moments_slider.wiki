@@ -6,6 +6,7 @@ Welcome to the syno_moments_slider wiki!
 ---
 
 # Node.js
+- [[options of npm install]]
 - [[how to encode an image to base64 format and put into a HTML file]]
 
 ---

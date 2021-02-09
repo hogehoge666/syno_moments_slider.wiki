@@ -25,6 +25,11 @@ Welcome to the syno_moments_slider wiki!
 
 ---
 
+# Jest
+- [[how to test a ES6 scripts]]
+
+---
+
 # Nginx inside DSM
 - [[CORS request fails with SYNO.Photo.Thumbnail API]]
 - [[how to modify Nginx configuration]]

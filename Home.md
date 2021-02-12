@@ -30,6 +30,11 @@ Welcome to the syno_moments_slider wiki!
 
 ---
 
+# CSS/HTML
+- [[auto resizing image based on window size]]
+
+---
+
 # Nginx inside DSM
 - [[CORS request fails with SYNO.Photo.Thumbnail API]]
 - [[how to modify Nginx configuration]]

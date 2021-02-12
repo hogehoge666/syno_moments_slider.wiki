@@ -33,6 +33,7 @@ Welcome to the syno_moments_slider wiki!
 # CSS/HTML
 - [[auto resizing image based on window size]]
 - [[how to put an image in the center]]
+- [[overlapping an image and text]]
 
 ---
 

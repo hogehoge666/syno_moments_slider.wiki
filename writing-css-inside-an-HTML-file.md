@@ -1,7 +1,7 @@
 ```
 <html>
 <head>
-  <style>
+  <style type="text/css">
     .class1 {
        ...
     }

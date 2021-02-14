@@ -35,6 +35,7 @@ Welcome to the syno_moments_slider wiki!
 - [[how to put an image in the center]]
 - [[overlapping an image and text]]
 - [[centering a component]]
+- [[removing borders from a button]]
 
 ---
 

@@ -48,4 +48,4 @@ Welcome to the syno_moments_slider wiki!
 # Nginx inside DSM
 - [[CORS request fails with SYNO.Photo.Thumbnail API]]
 - [[how to modify Nginx configuration]]
-- [[how to reload Nginx server from cli]]
+- [[reloading Nginx server from cli]]

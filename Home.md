@@ -34,6 +34,7 @@ Welcome to the syno_moments_slider wiki!
 - [[auto resizing image based on window size]]
 - [[how to put an image in the center]]
 - [[overlapping an image and text]]
+- [[centering a component]]
 
 ---
 

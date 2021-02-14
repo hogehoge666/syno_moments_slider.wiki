@@ -37,8 +37,11 @@ Welcome to the syno_moments_slider wiki!
 - [[overlapping an image and text]]
 - [[centering a component]]
 - [[removing borders from a button]]
-- [[writing css inside an HTML file]]
+- [[writing CSS inside an HTML file]]
+- [[importing external CSS file into an HTML file]]
 - [[writing JavaScript inside an HTML file]]
+- [[importing external JavaScript file into an HTML file]]
+
 
 ---
 

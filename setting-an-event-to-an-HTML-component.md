@@ -7,8 +7,18 @@
 ```
       document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('start').addEventListener('click', () => {
-          startSlideshow();
+          startSomething();
         }, false);
 
       }, false);
+```
+
+---
+
+### HTML
+
+```
+  <button id="start" type="button" class="btn btn-primary">
+    Start!
+  </button>
 ```

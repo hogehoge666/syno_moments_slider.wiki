@@ -2,6 +2,7 @@ Welcome to the syno_moments_slider wiki!
 
 # JavaScript
 - [[how to write HTML texts into a HTML file]]
+- [[setting an event to an HTML component]]
 
 ---
 

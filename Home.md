@@ -3,13 +3,13 @@ Welcome to the syno_moments_slider wiki!
 # JavaScript
 - [[how to write HTML texts into a HTML file]]
 - [[setting an event to an HTML component]]
-- [[encoding an image to base64 in browser]]
+- [[encoding an image to base64 with Fetch API]]
+- [[encoding an image to base64 with Axios]]
 
 ---
 
 # Node.js
 - [[options of npm install]]
-- [[encoding an image to base64 in node.js]]
 
 ---
 

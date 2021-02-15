@@ -1,4 +1,4 @@
-- If you are using Axios to fetch the image, make sure you set responseType to arraybuffer
+- Make sure you set responseType to arraybuffer when you make a GET request using Axios
 - Encode the image into base64 format
 
 ```

@@ -7,7 +7,7 @@
 
 ---
 
-# Error sending/receiving data
+# Errors sending/receiving data
 
 ## Problem
 - The Browser doesn't allow cross-origin if the server you are making a request to doesn't send Access-Control-Allow-XXX headers.

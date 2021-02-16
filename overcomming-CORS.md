@@ -4,7 +4,6 @@
 
 - if your production environment doesn't require CORS, use a reverse proxy server
 - don't waste your time trying to make CORS work
-- 
 
 ---
 
@@ -67,5 +66,23 @@ SameSite=None,Secure
 
 - making CORS work is hard
 - if your production environment requires CORS, there are libraries/frameworks that do the heavy lifting for you
+- use them as they are easier and safer
 - if you want to make CORS work just for your local development, simply use a reverse proxy
-- don't waste your time working on things you don't use in production
+  - don't waste your time working on things you don't use in production
+- Here is an example of a reverse proxy configuration
+  - name it http.XXX.conf and place it in /etc/nginx/conf.d
+
+```
+server {
+  listen  15000;
+
+  location / {
+    root  /usr/share/nginx/html/synoMomentsSlider;
+    index  index.html index.htm;
+  }
+
+  location /webapi {
+    proxy_pass  http://192.168.11.2:5000;
+  }
+}
+```

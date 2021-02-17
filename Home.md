@@ -30,6 +30,7 @@ Welcome to the syno_moments_slider wiki!
 
 # Jest
 - [[how to test an ES6 script]]
+- [[testing setInterval]]
 
 ---
 

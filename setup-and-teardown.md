@@ -1,0 +1,12 @@
+
+```
+beforeEach(() => {
+  initializeCityDatabase();
+});
+```
+
+```
+afterEach(() => {
+  clearCityDatabase();
+});
+```

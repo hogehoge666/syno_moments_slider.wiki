@@ -1,6 +1,6 @@
-fetch API automatically includes cookies in the request header.
-node-fetch doesn't.
-use fetch-cookie module to mimic fetch API behavior.
+- fetch API automatically includes cookies in the request header.
+- node-fetch doesn't.
+- use fetch-cookie module to mimic fetch API behavior.
 
 ### install
 ```

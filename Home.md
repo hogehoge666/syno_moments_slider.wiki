@@ -34,6 +34,7 @@ Welcome to the syno_moments_slider wiki!
 - [[fetch is not sending cookie]]
 - [[readAsDataURL doesn't work in Jest]]
 - [[skipping a test]]
+- [[setup and teardown]]
 
 ---
 

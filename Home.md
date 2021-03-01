@@ -5,6 +5,7 @@ Welcome to the syno_moments_slider wiki!
 - [[setting an event to an HTML component]]
 - [[encoding an image to base64 with Fetch API]]
 - [[importing ES6 modules in browser environement]]
+- [[zero padding time]]
 
 ---
 
